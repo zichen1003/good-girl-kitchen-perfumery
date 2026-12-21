@@ -4,7 +4,7 @@ import os
 import tempfile
 
 TEXT = """Good Girl, Inspired: Kitchen Perfumery Recipe
-DIY inspired-by, not affiliated/equivalent. ~30 ml, 20% concentrate. Need 0.01 g scale, beaker, spray bottle, gloves.
+DIY inspired-by, not affiliated/equivalent. ~30 ml, 20% concentrate. Need 0.01 g scale, beaker, amber spray bottle, gloves.
 Concentrate 5.00 g (fragrance oils/absolutes): almond 0.40 g (8%), coffee 0.60 g (12%), tuberose 1.00 g (20%), jasmine sambac 0.90 g (18%), tonka bean 0.80 g (16%), cacao 0.50 g (10%), vanilla 0.80 g (16%).
 Base: perfumer's alcohol 19.00 g + dipropylene glycol 1.00 g; batch 25.00 g.
 Mix: tare beaker; add vanilla, tonka, cacao, almond, coffee, jasmine, tuberose; stir 2 min. Stir in glycol, then alcohol slowly; stir 3 min till clear. Funnel to bottle; label date/ingredients.
